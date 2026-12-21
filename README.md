@@ -1,7 +1,7 @@
 
 # 🌌 FreeGen-2API: 奇美拉协议 · 完美渲染版 (Cloudflare Worker)
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/zhaochengbiao005/mitnc/blob/main/LICENSE)
 [![Deploy to Cloudflare Workers](https://img.shields.io/badge/Deploy%20to-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://deploy.workers.cloudflare.com/?url=https://github.com/lza6/freegen-2api-cfwork)
 [![Status](https://img.shields.io/badge/Status-Stable_v1.0.2-success.svg)]()
 
@@ -63,7 +63,7 @@
 freegen-2api-cfwork/
 ├── _worker.js (或 index.js)  # 🌟 核心灵魂：包含路由、API 转换、WebSocket 轮询、WebUI 的所有逻辑
 ├── README.md                 # 📖 你正在阅读的哲学与技术指南
-└── LICENSE                   # ⚖️ Apache 2.0 开源协议
+└── LICENSE                   # ⚖️ MITNC-1.0 开源协议
 ```
 *(注：所有 HTML/CSS/JS 前端代码均以模板字符串形式优雅地内嵌在 Worker 脚本中，实现了真正的“开箱即用”。)*
 
@@ -157,9 +157,9 @@ freegen-2api-cfwork/
 
 ## 📜 开源协议 (License)
 
-本项目采用 **Apache License 2.0** 协议开源。
+本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`LicenseRef-MITNC-1.0`）协议开源。
 
-这意味着：你可以自由地使用、修改、分发本项目，甚至用于商业用途。但请保留原作者的版权声明。我们鼓励开源精神，希望你能将修改后的优秀代码回馈给社区！
+这意味着：除协议第 2 条排除的实体外，你可以自由地使用、修改、分发本项目，甚至用于商业用途，但须保留版权声明、本许可声明及第 2 条条款。详见 [LICENSE](LICENSE)。
 
 > **💡 最后的寄语**：
 > 编程是一场充满未知的冒险。当你看到屏幕上成功渲染出第一张 AI 图像时，那种多巴胺分泌的快感是无与伦比的。不要害怕报错，每一个 Bug 都是通往大师之路的路标。
